@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <!----Font Awesome cdn font icon css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" > 
+</head>
+<body>
+    <div class="hero-header">
+        <div class="wrapper">
+            <header>
+                <div class="logo">
+                    <div class="logo-initial">JA</div>
+                    <div class="logo-text">John Andrew</div>   
+                </div>
+                <nav>
+                    <div class="togglebtn">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <ul class="navlinks">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Portfolio UwU</a></li>
+                        <li><a href="#">Resume OwO</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact OvO</a></li>
+                    </ul>
+                </nav>
+            </header>
+
+            <div class="container">
+                <div class="hero-pic">
+                    <img src="images/download.png" alt="Portfolio_project">
+                </div>
+
+                <div class="hero-text">
+                    <h5>Hi, I'm <span class="input">OwO developer</span></h5>
+                    <h1>John Andrew</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ut rerum at, beatae quia quos quis facilis reiciendis? Dolorum facere vero dolorem vel ducimus officia enim exercitationem delectus rem voluptates. Repellat.</p>
+                    
+                    <div class="btn-group">
+                        <a href="#" class="btn active">Download CV</a>
+                        <a href="#" class="btn">Contact</a>
+                    </div>
+                    
+                    <div class="social">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div> 
+            </div> 
+        </div> 
+    </div>  
+
+    <footer>
+        <p>&copy; 2026 John Andrew. All rights reserved.</p>
+    </footer>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="script.js">
+        var togglebtn = document.querySelector(".togglebtn");
+        var nav=document.querySelector(".navlinks");
+        var links=document.querySelectorAll(".navlinks li");
+
+        togglebtn.addEventListener("click", function(){
+            this.classList.toggle("click");
+            nav.classList.toggle("active");
+        });
+
+        var typed=new Typed(".input",{
+            strings:["OwO developer", "UwUloper", "Nyaaa coder"],
+            typeSpeed:70,
+            backSpeed:55,
+            loop:true    
+        })
+    </script>
+</body>
+</html>
